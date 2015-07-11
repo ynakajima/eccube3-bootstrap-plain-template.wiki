@@ -4,3 +4,5 @@
 
 * `app` : [[Eccube\Application]]
 * `BaseInfo` : [[Eccube\Entity\BaseInfo]]
+* `PageLayout` : [[Eccube\Entity\PageLayout]]
+* `title` : タイトル文字列
