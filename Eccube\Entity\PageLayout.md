@@ -1,7 +1,7 @@
 # Eccube\Entity\PageLayout
 
 ## author
-* type : NULL
+* type : string
 * Twigから実行される関数 : `getAuthor()`
 
 ## blockPositions
@@ -29,11 +29,11 @@
 * Twigから実行される関数 : `getContentsTopPosition()`
 
 ## createDate
-* type : [[DateTime]]
+* type : DateTime
 * Twigから実行される関数 : `getCreateDate()`
 
 ## description
-* type : NULL
+* type : string
 * Twigから実行される関数 : `getDescription()`
 
 ## deviceType
@@ -133,11 +133,11 @@
 * Twigから実行される関数 : `getUnusedPosition()`
 
 ## updateDate
-* type : [[DateTime]]
+* type : DateTime
 * Twigから実行される関数 : `getUpdateDate()`
 
 ## updateUrl
-* type : NULL
+* type : string
 * Twigから実行される関数 : `getUpdateUrl()`
 
 ## url
