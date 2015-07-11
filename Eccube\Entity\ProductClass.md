@@ -21,7 +21,7 @@
 * Twigから実行される関数 : `getCreateDate()`
 
 ## creator
-* type : [[DoctrineProxy\__CG__\Eccube\Entity\Member]]
+* type : [[Eccube\Entity\Member]]
 * Twigから実行される関数 : `getCreator()`
 
 ## delFlg
@@ -57,7 +57,7 @@
 * Twigから実行される関数 : `getPrice02IncTax()`
 
 ## product
-* type : [[DoctrineProxy\__CG__\Eccube\Entity\Product]]
+* type : [[Eccube\Entity\Product]]
 * Twigから実行される関数 : `getProduct()`
 
 ## productStock
@@ -65,7 +65,7 @@
 * Twigから実行される関数 : `getProductStock()`
 
 ## productType
-* type : [[DoctrineProxy\__CG__\Eccube\Entity\Master\ProductType]]
+* type : [[Eccube\Entity\Master\ProductType]]
 * Twigから実行される関数 : `getProductType()`
 
 ## saleLimit
