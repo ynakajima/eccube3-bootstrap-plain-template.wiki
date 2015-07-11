@@ -340,7 +340,6 @@
 * translator.message_selector : Symfony\Component\Translation\MessageSelector
 * translator.domains : array
 * locale_fallbacks : array
- * 0 : string
 * session.test : boolean
 * session : Symfony\Component\HttpFoundation\Session\Session
 * session.storage.handler : Symfony\Component\HttpFoundation\Session\Storage\Handler\NativeFileSessionHandler
@@ -359,7 +358,6 @@
  * debug : boolean
  * strict_variables : boolean
 * twig.form.templates : array
- * 0 : string
 * twig.path : array
 * twig.templates : array
 * twig : Twig_Environment
@@ -369,83 +367,10 @@
 * url_generator : Symfony\Component\Routing\Generator\UrlGenerator
 * form.secret : string
 * form.types : array
- * 0 : Eccube\Form\Type\NameType
- * 1 : Eccube\Form\Type\TelType
- * 2 : Eccube\Form\Type\FaxType
- * 3 : Eccube\Form\Type\AddressType
- * 4 : Eccube\Form\Type\PaymentType
- * 5 : Eccube\Form\Type\DeliveryType
- * 6 : Eccube\Form\Type\DeliveryDateType
- * 7 : Eccube\Form\Type\DeliveryFeeType
- * 8 : Eccube\Form\Type\DeliveryTimeType
- * 9 : Eccube\Form\Type\ProductTypeType
- * 10 : Eccube\Form\Type\PaymentRegisterType
- * 11 : Eccube\Form\Type\MailType
- * 12 : Eccube\Form\Type\MailTemplateType
- * 13 : Eccube\Form\Type\CategoryType
- * 14 : Eccube\Form\Type\Master\JobType
- * 15 : Eccube\Form\Type\Master\CustomerStatusType
- * 16 : Eccube\Form\Type\Master\OrderStatusType
- * 17 : Eccube\Form\Type\Master\CalcRuleType
- * 18 : Eccube\Form\Type\Master\SexType
- * 19 : Eccube\Form\Type\Master\DispType
- * 20 : Eccube\Form\Type\Master\PrefType
- * 21 : Eccube\Form\Type\Master\ZipType
- * 22 : Eccube\Form\Type\Master\ProductTypeType
- * 23 : Eccube\Form\Type\Master\ProductListMaxType
- * 24 : Eccube\Form\Type\Master\ProductListOrderByType
- * 25 : Eccube\Form\Type\Master\PageMaxType
- * 26 : Eccube\Form\Type\EntryType
- * 27 : Eccube\Form\Type\CustomerType
- * 28 : Eccube\Form\Type\AddCartType
- * 29 : Eccube\Form\Type\SearchProductType
- * 30 : Eccube\Form\Type\CustomerLoginType
- * 31 : Eccube\Form\Type\CustomerAddressType
- * 32 : Eccube\Form\Type\ContactType
- * 33 : Eccube\Form\Type\ShopMasterType
- * 34 : Eccube\Form\Type\TradelawType
- * 35 : Eccube\Form\Type\TaxRuleType
- * 36 : Eccube\Form\Type\MainEditType
- * 37 : Eccube\Form\Type\BlockType
- * 38 : Eccube\Form\Type\OrderSearchType
- * 39 : Eccube\Form\Type\ShoppingType
- * 40 : Eccube\Form\Type\NonMemberType
- * 41 : Eccube\Form\Type\ShippingMultiType
- * 42 : Eccube\Form\Type\OrderType
- * 43 : Eccube\Form\Type\OrderDetailType
- * 44 : Eccube\Form\Type\ShippingType
- * 45 : Eccube\Form\Type\ShoppingShippingType
- * 46 : Eccube\Form\Type\ShipmentItemType
- * 47 : Eccube\Form\Type\CustomerAgreementType
- * 48 : Eccube\Form\Type\ForgotType
- * 49 : Eccube\Form\Type\Admin\LoginType
- * 50 : Eccube\Form\Type\Admin\ProductType
- * 51 : Eccube\Form\Type\Admin\ProductClassType
- * 52 : Eccube\Form\Type\Admin\SearchProductType
- * 53 : Eccube\Form\Type\Admin\SearchCustomerType
- * 54 : Eccube\Form\Type\Admin\SearchOrderType
- * 55 : Eccube\Form\Type\Admin\CustomerType
- * 56 : Eccube\Form\Type\Admin\ClassNameType
- * 57 : Eccube\Form\Type\Admin\ClassCategoryType
- * 58 : Eccube\Form\Type\Admin\CategoryType
- * 59 : Eccube\Form\Type\Admin\MemberType
- * 60 : Eccube\Form\Type\Admin\PageLayoutType
- * 61 : Eccube\Form\Type\Admin\NewsType
- * 62 : Eccube\Form\Type\Admin\TemplateType
- * 63 : Eccube\Form\Type\Admin\SecurityType
- * 64 : Eccube\Form\Type\Admin\PluginLocalInstallType
- * 65 : Eccube\Form\Type\Admin\PluginManagementType
 * form.type.extensions : array
- * 0 : Eccube\Form\Extension\HelpTypeExtension
- * 1 : Eccube\Form\Extension\FreezeTypeExtension
- * 2 : Symfony\Component\Form\Extension\DataCollector\Type\DataCollectorTypeExtension
 * form.type.guessers : array
 * form.extension.csrf : Symfony\Component\Form\Extension\Csrf\CsrfExtension
 * form.extensions : array
- * 0 : Symfony\Component\Form\Extension\Csrf\CsrfExtension
- * 1 : Symfony\Component\Form\Extension\HttpFoundation\HttpFoundationExtension
- * 2 : Symfony\Component\Form\Extension\Validator\ValidatorExtension
- * 3 : Symfony\Bridge\Doctrine\Form\DoctrineOrmExtension
 * form.factory : Symfony\Component\Form\FormFactory
 * form.resolved_type_factory : Symfony\Component\Form\Extension\DataCollector\Proxy\ResolvedTypeFactoryDataCollectorProxy
 * form.csrf_provider : Symfony\Component\Form\Extension\Csrf\CsrfProvider\SessionCsrfProvider
@@ -453,7 +378,6 @@
 * validator.mapping.class_metadata_factory : Symfony\Component\Validator\Mapping\ClassMetadataFactory
 * validator.validator_factory : Silex\ConstraintValidatorFactory
 * validator.object_initializers : array
- * 0 : Symfony\Bridge\Doctrine\Validator\DoctrineInitializer
 * swiftmailer.options : array
  * transport : string
  * host : NULL
@@ -545,22 +469,10 @@
 * orm.em.config : Doctrine\ORM\Configuration
 * orm.em.options : array
  * mappings : array
-  * 0 : array
-   * type : string
-   * namespace : string
-   * path : array
-    * 0 : string
-    * 1 : string
 * orm.ems.options : array
  * default : array
   * connection : string
   * mappings : array
-   * 0 : array
-    * type : string
-    * namespace : string
-    * path : array
-     * 0 : string
-     * 1 : string
   * types : array
 * orm.ems.default : string
 * orm.cache.instances.default.metadata : Doctrine\Common\Cache\ArrayCache
@@ -580,21 +492,6 @@
 * dbs.default : string
 * security.role_hierarchy : array
 * security.access_rules : array
- * 0 : array
-  * 0 : string
-  * 1 : string
- * 1 : array
-  * 0 : string
-  * 1 : string
- * 2 : array
-  * 0 : string
-  * 1 : string
- * 3 : array
-  * 0 : string
-  * 1 : string
- * 4 : array
-  * 0 : string
-  * 1 : string
 * security.hide_user_not_found : boolean
 * security : Symfony\Component\Security\Core\SecurityContext
 * security.authentication_manager : Symfony\Component\Security\Core\Authentication\AuthenticationProviderManager
@@ -603,8 +500,6 @@
 * security.user_checker : Symfony\Component\Security\Core\User\UserChecker
 * security.access_manager : Symfony\Component\Security\Core\Authorization\AccessDecisionManager
 * security.voters : array
- * 0 : Symfony\Component\Security\Core\Authorization\Voter\RoleHierarchyVoter
- * 1 : Symfony\Component\Security\Core\Authorization\Voter\AuthenticatedVoter
 * security.firewall : Symfony\Component\Security\Http\Firewall
 * security.channel_listener : Symfony\Component\Security\Http\Firewall\ChannelListener
 * security.authentication_listener.factory.logout : Closure
@@ -715,36 +610,6 @@
 * eccube.event.dispatcher : Symfony\Component\EventDispatcher\EventDispatcher
 * profiler.mount_prefix : string
 * data_collector.templates : array
- * 0 : array
-  * 0 : string
-  * 1 : string
- * 1 : array
-  * 0 : string
-  * 1 : string
- * 2 : array
-  * 0 : string
-  * 1 : string
- * 3 : array
-  * 0 : string
-  * 1 : string
- * 4 : array
-  * 0 : string
-  * 1 : string
- * 5 : array
-  * 0 : string
-  * 1 : string
- * 6 : array
-  * 0 : string
-  * 1 : string
- * 7 : array
-  * 0 : string
-  * 1 : string
- * 8 : array
-  * 0 : string
-  * 1 : string
- * 9 : array
-  * 0 : string
-  * 1 : string
 * data_collectors : array
  * config : Closure
  * request : Closure
@@ -793,10 +658,6 @@
 * security.authentication_provider.customer.anonymous : Symfony\Component\Security\Core\Authentication\Provider\AnonymousAuthenticationProvider
 * security.exception_listener.customer : Symfony\Component\Security\Http\Firewall\ExceptionListener
 * security.authentication_providers : array
- * 0 : Symfony\Component\Security\Core\Authentication\Provider\DaoAuthenticationProvider
- * 2 : Symfony\Component\Security\Core\Authentication\Provider\AnonymousAuthenticationProvider
- * 3 : Symfony\Component\Security\Core\Authentication\Provider\DaoAuthenticationProvider
- * 5 : Symfony\Component\Security\Core\Authentication\Provider\AnonymousAuthenticationProvider
 * security.authentication.logout_handler.admin : Symfony\Component\Security\Http\Logout\DefaultLogoutSuccessHandler
 * security.authentication.success_handler.admin : Symfony\Component\Security\Http\Authentication\DefaultAuthenticationSuccessHandler
 * security.authentication.failure_handler.admin : Symfony\Component\Security\Http\Authentication\DefaultAuthenticationFailureHandler
