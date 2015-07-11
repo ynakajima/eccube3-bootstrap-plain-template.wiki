@@ -22,3 +22,6 @@
 * `error ` : `$app['security.last_error']($request)`
 * `email` : `$request->cookies->get('email')`
 * `form` : [[Symfony\Component\Form\FormView]]
+
+### 新着情報 `Block/news.twig`
+* `NewsList` : array\<[[Eccube\Entity\News]]\>
