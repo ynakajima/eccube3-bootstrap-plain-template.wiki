@@ -1,4 +1,4 @@
-# PageLayout : Eccube\Entity\PageLayout
+# Eccube\Entity\PageLayout
 
 ## author
 * type : NULL
@@ -13,19 +13,19 @@
 * Twigから実行される関数 : `getColumnNum()`
 
 ## contentsBottom
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getContentsBottom()`
 
 ## contentsBottomPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getContentsBottomPosition()`
 
 ## contentsTop
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getContentsTop()`
 
 ## contentsTopPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getContentsTopPosition()`
 
 ## createDate
@@ -49,27 +49,27 @@
 * Twigから実行される関数 : `getFileName()`
 
 ## footer
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getFooter()`
 
 ## footerPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getFooterPosition()`
 
 ## head
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getHead()`
 
 ## headPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getHeadPosition()`
 
 ## header
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getHeader()`
 
 ## headerPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getHeaderPosition()`
 
 ## id
@@ -77,23 +77,23 @@
 * Twigから実行される関数 : `getId()`
 
 ## keyword
-* type : NULL
+* type : string
 * Twigから実行される関数 : `getKeyword()`
 
 ## mainBottom
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getMainBottom()`
 
 ## mainBottomPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getMainBottomPosition()`
 
 ## mainTop
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getMainTop()`
 
 ## mainTopPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getMainTopPosition()`
 
 ## metaRobots
@@ -105,19 +105,19 @@
 * Twigから実行される関数 : `getName()`
 
 ## sideLeft
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getSideLeft()`
 
 ## sideLeftPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getSideLeftPosition()`
 
 ## sideRight
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getSideRight()`
 
 ## sideRightPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getSideRightPosition()`
 
 ## theme
@@ -125,11 +125,11 @@
 * Twigから実行される関数 : `getTheme()`
 
 ## unused
-* type : array
+* type : array\<[[Eccube\Entity\Block]]\>
 * Twigから実行される関数 : `getUnused()`
 
 ## unusedPosition
-* type : array
+* type : array\<[[Eccube\Entity\BlockPosition]]\>
 * Twigから実行される関数 : `getUnusedPosition()`
 
 ## updateDate
