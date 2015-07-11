@@ -1,4 +1,4 @@
-# app : Eccube\Application
+# Eccube\Application
 
 > [Pimple](http://pimple.sensiolabs.org/) のコンテナオブジェクト
 
