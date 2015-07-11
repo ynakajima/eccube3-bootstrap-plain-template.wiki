@@ -140,7 +140,7 @@
 * 軽減税率を有効にする
 
 ## pref
-* type : [[DoctrineProxy\__CG__\Eccube\Entity\Master\Pref]]
+* type : [[Eccube\Entity\Master\Pref]]
 * Twigから実行される関数 : `getPref()`
 * 都道府県
 
