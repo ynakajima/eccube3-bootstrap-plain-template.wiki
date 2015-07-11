@@ -2,5 +2,5 @@
 
 ## 全ページ共通
 
-* app: [[Eccube\Application]]
-* [[BaseInfo]]
+* `app` : [[Eccube\Application]]
+* `BaseInfo` : [[Eccube\Entity\BaseInfo]]
