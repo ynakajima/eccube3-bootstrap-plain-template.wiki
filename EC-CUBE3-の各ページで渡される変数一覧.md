@@ -52,3 +52,12 @@
 * `order_by_form ` :  [[Symfony\Component\Form\FormView]]
 * `forms ` :  array\<[[Symfony\Component\Form\FormView]]\>
 * `Category ` :  [[Eccube\Entity\Category]] 
+
+# 商品詳細ページ
+
+`Product/detail.twig`
+
+* `subtitle ` :  string (商品名)
+* `form` : [[Symfony\Component\Form\FormView]]
+* `product` : [[Eccube\Entity\Product]]
+* `is_favorite` : boolean
