@@ -34,5 +34,9 @@
 # 商品一覧ページ `Product/list.twig`
 
 * `subtitle ` :  string
-* `subtitle ` :  string
-* `subtitle ` :  string
+* `pagination ` :  [[Knp\Component\Pager\Pagination\SlidingPagination]]
+* `search_form ` :  [[Symfony\Component\Form\FormView]]
+* `disp_number_form ` :  [[Symfony\Component\Form\FormView]]
+* `order_by_form ` :  [[Symfony\Component\Form\FormView]]
+* `forms ` :  array\<[[Symfony\Component\Form\FormView]]\>
+* `Category ` :  [[Eccube\Entity\Category]] 
