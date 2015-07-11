@@ -16,3 +16,9 @@
 ### カテゴリ `Block/category.twig`
 
 * `Categories` : array\<[[Eccube\Entity\Category]]\>
+
+### ログイン `Block/login.twig`
+
+* `error ` : $app['security.last_error']($request)
+* `email` : $request->cookies->get('email')
+* `form` : [[Symfony\Component\Form\FormView]]
