@@ -1,4 +1,4 @@
-# BaseInfo
+# Eccube\Entity\BaseInfo
 
 基本情報
 
