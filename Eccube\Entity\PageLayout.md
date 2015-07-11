@@ -1,38 +1,145 @@
 # Eccube\Entity\PageLayout
 
-* `author` : NULL <small>by `getAuthor()`</small>
-* `blockPositions` : [[Doctrine\ORM\PersistentCollection]] <small>by `getBlockPositions()`</small>
-* `columnNum` : integer <small>by `getColumnNum()`</small>
-* `contentsBottom` : array <small>by `getContentsBottom()`</small>
-* `contentsBottomPosition` : array <small>by `getContentsBottomPosition()`</small>
-* `contentsTop` : array <small>by `getContentsTop()`</small>
-* `contentsTopPosition` : array <small>by `getContentsTopPosition()`</small>
-* `createDate` : [[DateTime]] <small>by `getCreateDate()`</small>
-* `description` : NULL <small>by `getDescription()`</small>
-* `deviceType` : [[Eccube\Entity\Master\DeviceType]] <small>by `getDeviceType()`</small>
-* `editFlg` : integer <small>by `getEditFlg()`</small>
-* `fileName` : string <small>by `getFileName()`</small>
-* `footer` : array <small>by `getFooter()`</small>
-* `footerPosition` : array <small>by `getFooterPosition()`</small>
-* `head` : array <small>by `getHead()`</small>
-* `headPosition` : array <small>by `getHeadPosition()`</small>
-* `header` : array <small>by `getHeader()`</small>
-* `headerPosition` : array <small>by `getHeaderPosition()`</small>
-* `id` : integer <small>by `getId()`</small>
-* `keyword` : NULL <small>by `getKeyword()`</small>
-* `mainBottom` : array <small>by `getMainBottom()`</small>
-* `mainBottomPosition` : array <small>by `getMainBottomPosition()`</small>
-* `mainTop` : array <small>by `getMainTop()`</small>
-* `mainTopPosition` : array <small>by `getMainTopPosition()`</small>
-* `metaRobots` : NULL <small>by `getMetaRobots()`</small>
-* `name` : string <small>by `getName()`</small>
-* `sideLeft` : array <small>by `getSideLeft()`</small>
-* `sideLeftPosition` : array <small>by `getSideLeftPosition()`</small>
-* `sideRight` : array <small>by `getSideRight()`</small>
-* `sideRightPosition` : array <small>by `getSideRightPosition()`</small>
-* `theme` : string <small>by `getTheme()`</small>
-* `unused` : array <small>by `getUnused()`</small>
-* `unusedPosition` : array <small>by `getUnusedPosition()`</small>
-* `updateDate` : [[DateTime]] <small>by `getUpdateDate()`</small>
-* `updateUrl` : NULL <small>by `getUpdateUrl()`</small>
-* `url` : string <small>by `getUrl()`</small>
+## author
+* type : NULL
+* Twigから実行される関数 : `getAuthor()`
+
+## blockPositions
+* type : [[Doctrine\ORM\PersistentCollection]]
+* Twigから実行される関数 : `getBlockPositions()`
+
+## columnNum
+* type : integer
+* Twigから実行される関数 : `getColumnNum()`
+
+## contentsBottom
+* type : array
+* Twigから実行される関数 : `getContentsBottom()`
+
+## contentsBottomPosition
+* type : array
+* Twigから実行される関数 : `getContentsBottomPosition()`
+
+## contentsTop
+* type : array
+* Twigから実行される関数 : `getContentsTop()`
+
+## contentsTopPosition
+* type : array
+* Twigから実行される関数 : `getContentsTopPosition()`
+
+## createDate
+* type : [[DateTime]]
+* Twigから実行される関数 : `getCreateDate()`
+
+## description
+* type : NULL
+* Twigから実行される関数 : `getDescription()`
+
+## deviceType
+* type : [[Eccube\Entity\Master\DeviceType]]
+* Twigから実行される関数 : `getDeviceType()`
+
+## editFlg
+* type : integer
+* Twigから実行される関数 : `getEditFlg()`
+
+## fileName
+* type : string
+* Twigから実行される関数 : `getFileName()`
+
+## footer
+* type : array
+* Twigから実行される関数 : `getFooter()`
+
+## footerPosition
+* type : array
+* Twigから実行される関数 : `getFooterPosition()`
+
+## head
+* type : array
+* Twigから実行される関数 : `getHead()`
+
+## headPosition
+* type : array
+* Twigから実行される関数 : `getHeadPosition()`
+
+## header
+* type : array
+* Twigから実行される関数 : `getHeader()`
+
+## headerPosition
+* type : array
+* Twigから実行される関数 : `getHeaderPosition()`
+
+## id
+* type : integer
+* Twigから実行される関数 : `getId()`
+
+## keyword
+* type : NULL
+* Twigから実行される関数 : `getKeyword()`
+
+## mainBottom
+* type : array
+* Twigから実行される関数 : `getMainBottom()`
+
+## mainBottomPosition
+* type : array
+* Twigから実行される関数 : `getMainBottomPosition()`
+
+## mainTop
+* type : array
+* Twigから実行される関数 : `getMainTop()`
+
+## mainTopPosition
+* type : array
+* Twigから実行される関数 : `getMainTopPosition()`
+
+## metaRobots
+* type : NULL
+* Twigから実行される関数 : `getMetaRobots()`
+
+## name
+* type : string
+* Twigから実行される関数 : `getName()`
+
+## sideLeft
+* type : array
+* Twigから実行される関数 : `getSideLeft()`
+
+## sideLeftPosition
+* type : array
+* Twigから実行される関数 : `getSideLeftPosition()`
+
+## sideRight
+* type : array
+* Twigから実行される関数 : `getSideRight()`
+
+## sideRightPosition
+* type : array
+* Twigから実行される関数 : `getSideRightPosition()`
+
+## theme
+* type : string
+* Twigから実行される関数 : `getTheme()`
+
+## unused
+* type : array
+* Twigから実行される関数 : `getUnused()`
+
+## unusedPosition
+* type : array
+* Twigから実行される関数 : `getUnusedPosition()`
+
+## updateDate
+* type : [[DateTime]]
+* Twigから実行される関数 : `getUpdateDate()`
+
+## updateUrl
+* type : NULL
+* Twigから実行される関数 : `getUpdateUrl()`
+
+## url
+* type : string
+* Twigから実行される関数 : `getUrl()`
