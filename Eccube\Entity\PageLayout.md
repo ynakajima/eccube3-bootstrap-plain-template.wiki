@@ -1,145 +1,109 @@
 # Eccube\Entity\PageLayout
 
-## author
+## author : `getAuthor()`
 * type : NULL
-* Twigから実行される関数 : `getAuthor()`
 
-## blockPositions
+## blockPositions : `getBlockPositions()`
 * type : [[Doctrine\ORM\PersistentCollection]]
-* Twigから実行される関数 : `getBlockPositions()`
 
-## columnNum
+## columnNum : `getColumnNum()`
 * type : integer
-* Twigから実行される関数 : `getColumnNum()`
 
-## contentsBottom
+## contentsBottom : `getContentsBottom()`
 * type : array
-* Twigから実行される関数 : `getContentsBottom()`
 
-## contentsBottomPosition
+## contentsBottomPosition : `getContentsBottomPosition()`
 * type : array
-* Twigから実行される関数 : `getContentsBottomPosition()`
 
-## contentsTop
+## contentsTop : `getContentsTop()`
 * type : array
-* Twigから実行される関数 : `getContentsTop()`
 
-## contentsTopPosition
+## contentsTopPosition : `getContentsTopPosition()`
 * type : array
-* Twigから実行される関数 : `getContentsTopPosition()`
 
-## createDate
+## createDate : `getCreateDate()`
 * type : [[DateTime]]
-* Twigから実行される関数 : `getCreateDate()`
 
-## description
+## description : `getDescription()`
 * type : NULL
-* Twigから実行される関数 : `getDescription()`
 
-## deviceType
+## deviceType : `getDeviceType()`
 * type : [[Eccube\Entity\Master\DeviceType]]
-* Twigから実行される関数 : `getDeviceType()`
 
-## editFlg
+## editFlg : `getEditFlg()`
 * type : integer
-* Twigから実行される関数 : `getEditFlg()`
 
-## fileName
+## fileName : `getFileName()`
 * type : string
-* Twigから実行される関数 : `getFileName()`
 
-## footer
+## footer : `getFooter()`
 * type : array
-* Twigから実行される関数 : `getFooter()`
 
-## footerPosition
+## footerPosition : `getFooterPosition()`
 * type : array
-* Twigから実行される関数 : `getFooterPosition()`
 
-## head
+## head : `getHead()`
 * type : array
-* Twigから実行される関数 : `getHead()`
 
-## headPosition
+## headPosition : `getHeadPosition()`
 * type : array
-* Twigから実行される関数 : `getHeadPosition()`
 
-## header
+## header : `getHeader()`
 * type : array
-* Twigから実行される関数 : `getHeader()`
 
-## headerPosition
+## headerPosition : `getHeaderPosition()`
 * type : array
-* Twigから実行される関数 : `getHeaderPosition()`
 
-## id
+## id : `getId()`
 * type : integer
-* Twigから実行される関数 : `getId()`
 
-## keyword
+## keyword : `getKeyword()`
 * type : NULL
-* Twigから実行される関数 : `getKeyword()`
 
-## mainBottom
+## mainBottom : `getMainBottom()`
 * type : array
-* Twigから実行される関数 : `getMainBottom()`
 
-## mainBottomPosition
+## mainBottomPosition : `getMainBottomPosition()`
 * type : array
-* Twigから実行される関数 : `getMainBottomPosition()`
 
-## mainTop
+## mainTop : `getMainTop()`
 * type : array
-* Twigから実行される関数 : `getMainTop()`
 
-## mainTopPosition
+## mainTopPosition : `getMainTopPosition()`
 * type : array
-* Twigから実行される関数 : `getMainTopPosition()`
 
-## metaRobots
+## metaRobots : `getMetaRobots()`
 * type : NULL
-* Twigから実行される関数 : `getMetaRobots()`
 
-## name
+## name : `getName()`
 * type : string
-* Twigから実行される関数 : `getName()`
 
-## sideLeft
+## sideLeft : `getSideLeft()`
 * type : array
-* Twigから実行される関数 : `getSideLeft()`
 
-## sideLeftPosition
+## sideLeftPosition : `getSideLeftPosition()`
 * type : array
-* Twigから実行される関数 : `getSideLeftPosition()`
 
-## sideRight
+## sideRight : `getSideRight()`
 * type : array
-* Twigから実行される関数 : `getSideRight()`
 
-## sideRightPosition
+## sideRightPosition : `getSideRightPosition()`
 * type : array
-* Twigから実行される関数 : `getSideRightPosition()`
 
-## theme
+## theme : `getTheme()`
 * type : string
-* Twigから実行される関数 : `getTheme()`
 
-## unused
+## unused : `getUnused()`
 * type : array
-* Twigから実行される関数 : `getUnused()`
 
-## unusedPosition
+## unusedPosition : `getUnusedPosition()`
 * type : array
-* Twigから実行される関数 : `getUnusedPosition()`
 
-## updateDate
+## updateDate : `getUpdateDate()`
 * type : [[DateTime]]
-* Twigから実行される関数 : `getUpdateDate()`
 
-## updateUrl
+## updateUrl : `getUpdateUrl()`
 * type : NULL
-* Twigから実行される関数 : `getUpdateUrl()`
 
-## url
+## url : `getUrl()`
 * type : string
-* Twigから実行される関数 : `getUrl()`
