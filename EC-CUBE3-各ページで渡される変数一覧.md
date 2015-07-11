@@ -24,4 +24,9 @@
 * `form` : [[Symfony\Component\Form\FormView]]
 
 ### 新着情報 `Block/news.twig`
+
 * `NewsList` : array\<[[Eccube\Entity\News]]\>
+
+### 商品検索 `Block/search_product.twig`
+
+* `form` : [[Symfony\Component\Form\Form]]
