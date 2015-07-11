@@ -2,5 +2,5 @@
 
 ## 全ページ共通
 
-* [[app]]
+* app: [[Eccube\Application]]
 * [[BaseInfo]]
