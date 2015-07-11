@@ -5,7 +5,7 @@
 * Twigから実行される関数 : `getBlockPositions()`
 
 ## createDate
-* type : [[DateTime]]
+* type : DateTime
 * Twigから実行される関数 : `getCreateDate()`
 
 ## deletableFlg
@@ -33,5 +33,5 @@
 * Twigから実行される関数 : `getName()`
 
 ## updateDate
-* type : [[DateTime]]
+* type : DateTime
 * Twigから実行される関数 : `getUpdateDate()`
