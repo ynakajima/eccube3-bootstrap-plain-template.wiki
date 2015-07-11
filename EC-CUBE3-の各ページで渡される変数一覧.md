@@ -9,29 +9,41 @@
 
 ## ブロック
 
-### カゴの中 `Block/cart.twig`
+### カゴの中 
+
+`Block/cart.twig`
 
 * `Cart` : [[Eccube\Entity\Cart]]
 
-### カテゴリ `Block/category.twig`
+### カテゴリ 
+
+`Block/category.twig`
 
 * `Categories` : array\<[[Eccube\Entity\Category]]\>
 
-### ログイン `Block/login.twig`
+### ログイン 
+
+`Block/login.twig`
 
 * `error ` : `$app['security.last_error']($request)`
 * `email` : `$request->cookies->get('email')`
 * `form` : [[Symfony\Component\Form\FormView]]
 
-### 新着情報 `Block/news.twig`
+### 新着情報 
+
+`Block/news.twig`
 
 * `NewsList` : array\<[[Eccube\Entity\News]]\>
 
-### 商品検索 `Block/search_product.twig`
+### 商品検索 
+
+`Block/search_product.twig`
 
 * `form` : [[Symfony\Component\Form\Form]]
 
-# 商品一覧ページ `Product/list.twig`
+# 商品一覧ページ 
+
+`Product/list.twig`
 
 * `subtitle ` :  string
 * `pagination ` :  [[Knp\Component\Pager\Pagination\SlidingPagination]]
