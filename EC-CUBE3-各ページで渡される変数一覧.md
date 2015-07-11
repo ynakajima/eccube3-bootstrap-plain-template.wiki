@@ -15,4 +15,4 @@
 
 ### カテゴリ `Block/category.twig`
 
-* `Categories` : [[Eccube\Entity\Category]]
+* `Categories` : array\<[[Eccube\Entity\Category]]\>
