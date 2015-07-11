@@ -12,3 +12,7 @@
 ### カゴの中 `Block/cart.twig`
 
 * `Cart` : [[Eccube\Entity\Cart]]
+
+### カテゴリ `Block/category.twig`
+
+* `Categories` : [[Eccube\Entity\Category]]
