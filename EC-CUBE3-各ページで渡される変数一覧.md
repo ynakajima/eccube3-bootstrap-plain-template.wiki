@@ -30,3 +30,9 @@
 ### 商品検索 `Block/search_product.twig`
 
 * `form` : [[Symfony\Component\Form\Form]]
+
+# 商品一覧ページ `Product/list.twig`
+
+* `subtitle ` :  string
+* `subtitle ` :  string
+* `subtitle ` :  string
