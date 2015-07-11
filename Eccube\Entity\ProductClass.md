@@ -17,7 +17,7 @@
 * Twigから実行される関数 : `getCode()`
 
 ## createDate
-* type : [[DateTime]]
+* type : DateTime
 * Twigから実行される関数 : `getCreateDate()`
 
 ## creator
@@ -93,7 +93,7 @@
 * Twigから実行される関数 : `getTaxRule()`
 
 ## updateDate
-* type : [[DateTime]]
+* type : DateTime
 * Twigから実行される関数 : `getUpdateDate()`
 
 ## enable
