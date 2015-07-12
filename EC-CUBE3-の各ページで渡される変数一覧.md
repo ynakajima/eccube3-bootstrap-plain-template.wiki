@@ -74,6 +74,10 @@
 
 * `form` : [[Symfony\Component\Form\FormView]]
 
+## MYページ/会員登録内容変更(完了ページ)
+
+`Mypage/change_complete.twig`
+
 ## MYページ/ログイン
 
 `Mypage/login.twig`
