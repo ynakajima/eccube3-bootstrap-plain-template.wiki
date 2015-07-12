@@ -41,7 +41,9 @@
 
 * `form` : [[Symfony\Component\Form\Form]]
 
-## 商品一覧ページ 
+## ページ
+
+### 商品一覧ページ 
 
 `Product/list.twig`
 
@@ -53,7 +55,7 @@
 * `forms ` :  array\<[[Symfony\Component\Form\FormView]]\>
 * `Category ` :  [[Eccube\Entity\Category]] 
 
-## 商品詳細ページ
+### 商品詳細ページ
 
 `Product/detail.twig`
 
@@ -62,23 +64,23 @@
 * `product` : [[Eccube\Entity\Product]]
 * `is_favorite` : boolean
 
-## MYページ
+### MYページ
 
 `Mypage/index.twig`
 
 * `pagination ` :  [[Knp\Component\Pager\Pagination\SlidingPagination]]
 
-## MYページ/会員登録内容変更(入力ページ)
+### MYページ/会員登録内容変更(入力ページ)
 
 `Mypage/change.twig`
 
 * `form` : [[Symfony\Component\Form\FormView]]
 
-## MYページ/会員登録内容変更(完了ページ)
+### MYページ/会員登録内容変更(完了ページ)
 
 `Mypage/change_complete.twig`
 
-## MYページ/ログイン
+### MYページ/ログイン
 
 `Mypage/login.twig`
 
