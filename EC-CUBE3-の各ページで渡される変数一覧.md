@@ -62,6 +62,12 @@
 * `product` : [[Eccube\Entity\Product]]
 * `is_favorite` : boolean
 
+# MYページ
+
+`Mypage/index.twig`
+
+* `pagination ` :  [[Knp\Component\Pager\Pagination\SlidingPagination]]
+
 # MYページ/ログイン
 
 `Mypage/login.twig`
