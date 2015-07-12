@@ -61,3 +61,10 @@
 * `form` : [[Symfony\Component\Form\FormView]]
 * `product` : [[Eccube\Entity\Product]]
 * `is_favorite` : boolean
+
+# MYページ/ログイン
+
+`Mypage/login.twig`
+
+* `error` :  string (エラー内容)
+* `form` : [[Symfony\Component\Form\FormView]]
